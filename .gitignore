@@ -1,0 +1,9 @@
+vendor/
+vendor.zip
+composer.phar
+*.log
+.env
+.DS_Store
+Thumbs.db
+lib/config.php
+lib/config.php
